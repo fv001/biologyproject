@@ -3,7 +3,6 @@ import SubSection from "@/components/SubSection";
 import DiagramFigure from "@/components/DiagramFigure";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
-import millerUreyImg from "@assets/generated_images/Miller-Urey_experiment_apparatus_9f9582e5.png";
 import fossilImg from "@assets/generated_images/Fossil_layers_geological_strata_419d6b41.png";
 import homologousImg from "@assets/generated_images/Homologous_structures_comparison_5f7b5b64.png";
 import humanEvolutionImg from "@assets/generated_images/Human_evolution_timeline_d86a30d9.png";
@@ -17,43 +16,8 @@ export default function Evolution() {
 
       <SubSection title="Origin of Life">
         <p className="text-lg text-foreground leading-relaxed">
-          The origin of life on Earth is believed to have occurred approximately 3.5-4 billion years ago. Several hypotheses attempt to explain how life began from non-living matter.
+          The origin of life on Earth is believed to have occurred approximately 3.5-4 billion years ago. Several hypotheses attempt to explain how life began from non-living matter, including theories about chemical evolution in early Earth conditions.
         </p>
-        
-        <Card className="mt-6">
-          <CardHeader>
-            <CardTitle className="text-xl">Miller-Urey Experiment (1953)</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-4">
-            <p className="text-foreground">
-              Stanley Miller and Harold Urey conducted a groundbreaking experiment to simulate conditions on early Earth and test the hypothesis of chemical evolution.
-            </p>
-            
-            <DiagramFigure
-              src={millerUreyImg}
-              alt="Miller-Urey experiment apparatus"
-              caption="Figure 1: The Miller-Urey apparatus simulating early Earth conditions"
-            />
-            
-            <div>
-              <strong className="text-foreground">Experimental Setup:</strong>
-              <ul className="list-disc list-inside ml-4 mt-2 space-y-1 text-foreground">
-                <li>Mixture of gases: methane (CH₄), ammonia (NH₃), hydrogen (H₂), and water vapor</li>
-                <li>Electric sparks simulated lightning</li>
-                <li>Apparatus heated to simulate atmospheric conditions</li>
-              </ul>
-            </div>
-            
-            <div>
-              <strong className="text-foreground">Results:</strong>
-              <ul className="list-disc list-inside ml-4 mt-2 space-y-1 text-foreground">
-                <li>Formation of simple organic compounds including amino acids</li>
-                <li>Demonstrated that organic molecules could form from inorganic precursors</li>
-                <li>Supported the theory of chemical evolution</li>
-              </ul>
-            </div>
-          </CardContent>
-        </Card>
       </SubSection>
 
       <SubSection title="Theories of Evolution">
